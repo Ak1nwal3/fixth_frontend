@@ -23,7 +23,7 @@ export default function Faq() {
             <em className="italic text-brand">answered.</em>
           </h2>
           <p className="mt-5 max-w-[360px] text-[16px] leading-[1.55] text-ink/60">
-            Still unsure? Drop us a line and a real person on the Fixth team gets back within a day.
+            Still unsure? Drop us a line and someone from the FIXTH team will get back to you.
           </p>
           <div className="mt-7 rounded-2xl border border-line bg-cream/70 p-5">
             <div className="flex items-center gap-3">

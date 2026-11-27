@@ -28,6 +28,13 @@ export default function HomeNavbar() {
 
         <div className="flex items-center gap-2">
           <SmartLink
+            href={routes.companySignUp}
+            aria-label="Find engineering talent for your company"
+            className="hidden h-10 items-center rounded-lg border border-ink/15 px-4 text-[15px] font-semibold text-navy transition-colors hover:border-brand hover:text-brand lg:inline-flex"
+          >
+            Find talent
+          </SmartLink>
+          <SmartLink
             href={routes.signIn}
             className="hidden h-10 items-center rounded-lg border border-brand-line bg-brand-soft px-4 text-[15px] font-semibold text-brand transition-colors hover:border-brand sm:inline-flex"
           >
@@ -67,21 +74,30 @@ export default function HomeNavbar() {
                 </a>
               ))}
             </nav>
-            <div className="flex items-center gap-2 border-t border-line bg-cream/60 p-4">
+            <div className="flex flex-col gap-2 border-t border-line bg-cream/60 p-4">
               <SmartLink
-                href={routes.signIn}
+                href={routes.companySignUp}
                 onClick={close}
-                className="inline-flex h-11 flex-1 items-center justify-center rounded-lg border border-brand-line bg-brand-soft text-[14px] font-semibold text-brand"
+                className="inline-flex h-11 items-center justify-center gap-1.5 rounded-lg border border-brand-line bg-brand-soft text-[14px] font-semibold text-brand"
               >
-                Sign in
+                Find engineering talent <ArrowRight className="size-4" />
               </SmartLink>
-              <SmartLink
-                href={routes.studentSignUp}
-                onClick={close}
-                className="inline-flex h-11 flex-1 items-center justify-center gap-1.5 rounded-lg bg-brand text-[14px] font-semibold text-white"
-              >
-                Get started <ArrowRight className="size-4" />
-              </SmartLink>
+              <div className="flex items-center gap-2">
+                <SmartLink
+                  href={routes.signIn}
+                  onClick={close}
+                  className="inline-flex h-11 flex-1 items-center justify-center rounded-lg border border-brand-line bg-white text-[14px] font-semibold text-brand"
+                >
+                  Sign in
+                </SmartLink>
+                <SmartLink
+                  href={routes.studentSignUp}
+                  onClick={close}
+                  className="inline-flex h-11 flex-1 items-center justify-center gap-1.5 rounded-lg bg-brand text-[14px] font-semibold text-white"
+                >
+                  Get started <ArrowRight className="size-4" />
+                </SmartLink>
+              </div>
             </div>
           </div>
         </div>

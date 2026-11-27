@@ -179,14 +179,14 @@ export default function ForStudents() {
 
       <div className="relative mx-auto max-w-[1240px] px-6 py-24 lg:px-10 lg:py-32">
         <div className="mx-auto max-w-[900px] text-center">
-          <p className="text-[13px] font-semibold uppercase tracking-[0.14em] text-cyan/90">For students</p>
+          <p className="text-[13px] font-semibold uppercase tracking-[0.14em] text-cyan/90">For engineering talent</p>
           <h2 className="mt-4 font-display text-[36px] font-semibold leading-[1.03] tracking-[-0.03em] sm:text-[48px] lg:text-[60px]">
-            We connect engineering students to <em className="italic text-cyan">real openings</em>
-            <br className="hidden sm:block" /> from trusted companies.
+            Build Your Skills.
+            <br className="hidden sm:block" /> <em className="italic text-cyan">Shape Your Engineering Future.</em>
           </h2>
           <p className="mx-auto mt-5 max-w-[620px] text-[17px] leading-[1.55] text-white/65">
-            One verified profile, one tap to apply. Fixth routes it straight to a company that's actively hiring, then
-            keeps you posted at every step.
+            Discover meaningful engineering opportunities, connect with industry employers, showcase your capabilities
+            and gain the practical experience needed to advance your engineering career.
           </p>
         </div>
 
@@ -198,16 +198,16 @@ export default function ForStudents() {
 
         <div className="relative mt-20 flex flex-col items-center justify-center gap-4 sm:flex-row lg:mt-28">
           <SmartLink
-            href={routes.studentSignUp}
+            href={routes.discover}
             className="inline-flex h-12 items-center gap-2 rounded-lg bg-white px-6 text-[15px] font-semibold text-navy transition-colors hover:bg-cyan-soft"
           >
-            Create your free profile <ArrowRight className="size-4" />
+            Explore Opportunities <ArrowRight className="size-4" />
           </SmartLink>
           <SmartLink
-            href={routes.discover}
+            href={routes.studentSignUp}
             className="inline-flex h-12 items-center gap-2 px-5 text-[15px] font-semibold text-white/80 transition hover:text-white"
           >
-            Browse all openings
+            Create your free profile
           </SmartLink>
         </div>
       </div>

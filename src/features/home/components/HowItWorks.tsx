@@ -74,16 +74,20 @@ export default function HowItWorks() {
         <div className="relative mx-auto w-full max-w-[1100px] px-6 text-center">
           <p className="text-[13px] font-semibold uppercase tracking-[0.14em] text-white/85">How it works</p>
           <h2 className="mt-4 font-display text-[34px] font-semibold leading-[1.05] tracking-[-0.03em] sm:text-[44px] lg:text-[52px]">
-            Bridging <em className="italic text-cyan">the gap</em> between
-            <br className="hidden sm:block" /> students and companies.
+            Bridging the Gap Between
+            <br className="hidden sm:block" /> Engineering Talent <em className="italic text-cyan">and Industry.</em>
           </h2>
+          <p className="mx-auto mt-5 max-w-[640px] text-[16px] leading-[1.6] text-white/70">
+            Engineering companies need skilled talent, while emerging engineers need meaningful opportunities to
+            develop and demonstrate their capabilities. FIXTH brings both together.
+          </p>
         </div>
 
         <div className="relative mx-auto mt-10 w-full max-w-[1100px] px-6 sm:mt-20">
           <div className="relative z-10 mb-4 flex h-8 items-center justify-between text-[13px] text-white/60 sm:mb-6 sm:text-[14px]">
             <span data-fade-out className="inline-flex items-center gap-2">
               <span className="size-1.5 rounded-full bg-cyan" />
-              Students
+              Engineering talent
             </span>
             <span
               data-match
@@ -94,7 +98,7 @@ export default function HowItWorks() {
               Placed.
             </span>
             <span data-fade-out className="inline-flex items-center gap-2">
-              Companies
+              Engineering employers
               <span className="size-1.5 rounded-full bg-cyan" />
             </span>
           </div>

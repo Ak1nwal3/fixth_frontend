@@ -25,8 +25,8 @@ export interface NavLink {
 }
 
 export const navLinks: NavLink[] = [
-  { label: 'For students', href: '#students' },
-  { label: 'For companies', href: '#companies' },
+  { label: 'For talent', href: '#students' },
+  { label: 'For employers', href: '#companies' },
   { label: 'How it works', href: '#how' },
   { label: 'FAQ', href: '#faq' },
 ]
@@ -60,8 +60,8 @@ export const searchExamples = [
 ]
 
 export const heroPoints = [
-  'Every engineering discipline',
-  'CAC-verified companies',
+  'Built for engineering disciplines',
+  'Verified engineering employers',
   'One profile, every application',
   'Live status updates',
 ]
@@ -94,9 +94,18 @@ export const trustLogos: TrustLogo[] = [
 /* -------------------------------------------------------------------------- */
 
 export const howSteps = [
-  { title: 'Search', description: 'Browse verified openings by course and location.' },
-  { title: 'Apply', description: 'Send your profile and CV, no forms to repeat.' },
-  { title: 'Get placed', description: 'Track every step until a company says yes.' },
+  {
+    title: 'Discover',
+    description: 'Employers publish verified roles; talent finds relevant SIWES, industrial training and industry opportunities.',
+  },
+  {
+    title: 'Connect',
+    description: 'One professional profile powers every application, and every application lands in one employer workspace.',
+  },
+  {
+    title: 'Grow',
+    description: 'Employers shortlist and engage suitable candidates while talent gains practical industry experience.',
+  },
 ]
 
 /* -------------------------------------------------------------------------- */
@@ -137,18 +146,25 @@ export const studentMatches: StudentMatch[] = [
 /* -------------------------------------------------------------------------- */
 
 export const companySteps = [
-  { title: 'Post a role', description: 'Discipline, level, location, duration. Takes a couple of minutes.' },
   {
-    title: 'Get matched applicants',
-    description: 'Students see your role only if it fits their course, so every application is relevant.',
+    title: 'Create your company profile',
+    description: 'Tell engineering talent who you are and complete employer verification.',
   },
   {
-    title: 'Shortlist and hire',
-    description: 'Compare profiles side by side and message candidates without leaving Fixth.',
+    title: 'Publish a role',
+    description: 'Set the discipline, level, location and duration. Takes a couple of minutes.',
+  },
+  {
+    title: 'Review relevant applicants',
+    description: 'Every application arrives in one workspace, grouped by opportunity.',
+  },
+  {
+    title: 'Shortlist and engage',
+    description: 'Compare profiles side by side, shortlist the strongest, and unlock contact details to arrange next steps.',
   },
 ]
 
-export const companyPerks = ['Free to post', 'Matched by discipline and level', 'One place for every applicant']
+export const companyPerks = ['One workspace for every applicant', 'Relevant by discipline and level', 'Shortlist and engage directly']
 
 /* -------------------------------------------------------------------------- */
 /*                                      FAQ                                   */
@@ -156,32 +172,36 @@ export const companyPerks = ['Free to post', 'Matched by discipline and level', 
 
 export const faqs = [
   {
-    q: 'Do I need a school email to sign up?',
-    a: "A school email speeds verification up, but it isn't required. If you don't have one, sign up with a personal email and upload your student ID — our team manually verifies you, usually within a day.",
+    q: 'Who is FIXTH for?',
+    a: 'FIXTH serves both sides of the engineering recruitment market: engineering employers looking to build their talent pipeline, and emerging engineering talent — including students seeking SIWES and industrial training placements — looking for meaningful industry opportunities.',
   },
   {
-    q: 'Is Fixth really free for students?',
-    a: 'Yes. Creating a profile, applying to any opening, and tracking your applications is free. There is no premium tier for students.',
+    q: 'How does FIXTH verify employers?',
+    a: 'Every employer submits a valid CAC registration number and completes a company profile. Our team reviews each submission before any listing becomes visible, so talent only sees opportunities from reviewed organisations.',
   },
   {
-    q: 'What makes a company "verified"?',
-    a: 'Every company submits a valid CAC registration number and completes a company profile. Our admin team reviews each one before any listing becomes visible to students.',
+    q: 'How do employers find talent on FIXTH?',
+    a: 'Create a company profile, publish a role with the discipline, level, location and duration you need, then review the applications in one workspace. You can shortlist the strongest candidates and unlock their contact details to arrange interviews and next steps.',
   },
   {
-    q: 'Which courses can use Fixth?',
-    a: 'Fixth is built for engineering students. Every discipline — Mechanical, Electrical / Electronic, Civil, Chemical, Computer, Mechatronics, Petroleum, Industrial / Production and the rest — can apply where companies accept them.',
+    q: 'What opportunities can engineering talent discover?',
+    a: 'SIWES and industrial training placements, internships and early-career engineering roles across disciplines — Mechanical, Electrical, Civil, Chemical, Computer, Mechatronics, Petroleum and more — wherever employers are hiring.',
   },
   {
-    q: 'How do I know a company has seen my application?',
-    a: 'Your dashboard shows a live status for every application — Submitted, Viewed, Shortlisted, Rejected or Accepted. You also get a notification the moment a company updates it.',
+    q: 'Is FIXTH free for engineering talent?',
+    a: 'Yes. Creating a profile, applying to opportunities and tracking your applications is free.',
   },
   {
-    q: 'Can I apply to opportunities outside my discipline?',
-    a: 'Companies choose the eligible disciplines for each listing. Where a listing is open, you can apply; where a discipline restriction exists, Fixth will tell you upfront rather than wasting your time.',
+    q: 'What does it cost employers to get started?',
+    a: 'You can create a company profile and publish roles today. For current terms or a walkthrough of the employer workspace, contact us or book a demo and we will take you through it.',
+  },
+  {
+    q: 'How do I know an employer has seen my application?',
+    a: 'Your dashboard shows a live status for every application — Submitted, Viewed, Shortlisted, Rejected or Accepted — and you are notified the moment an employer updates it.',
   },
   {
     q: 'How is my data protected?',
-    a: 'Passwords are encrypted, CVs and IDs are stored on secure, access-controlled storage, and only verified companies you apply to can see your profile. You can delete your account and data at any time.',
+    a: 'Passwords are encrypted, documents are stored on secure, access-controlled storage, and only verified employers you apply to can see your profile. You can delete your account and data at any time.',
   },
 ]
 
@@ -191,19 +211,19 @@ export const faqs = [
 
 export const footerColumns: { title: string; links: NavLink[] }[] = [
   {
-    title: 'Students',
+    title: 'Engineering talent',
     links: [
       { label: 'Create profile', href: routes.studentSignUp },
-      { label: 'Browse openings', href: routes.discover },
+      { label: 'Browse opportunities', href: routes.discover },
       { label: 'How it works', href: '#how' },
       { label: 'Help & FAQ', href: '#faq' },
     ],
   },
   {
-    title: 'Companies',
+    title: 'Engineering employers',
     links: [
-      { label: 'Post a placement', href: routes.companySignUp },
-      { label: 'For companies', href: '#companies' },
+      { label: 'Find engineering talent', href: routes.companySignUp },
+      { label: 'For employers', href: '#companies' },
       { label: 'Book a demo', href: `${routes.contact}?subject=Demo` },
       { label: 'Sign in', href: routes.signIn },
     ],

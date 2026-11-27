@@ -223,30 +223,53 @@ export default function HomeHero() {
           className="home-intro group inline-flex h-10 items-center gap-3 rounded-lg border border-ink/[0.07] bg-white/70 pl-1.5 pr-4 text-[14px] text-ink/75 shadow-[0_1px_2px_rgba(0,0,46,.05),0_8px_24px_-12px_rgba(0,0,46,.15)] backdrop-blur transition-colors hover:border-ink/15 hover:text-ink"
         >
           <span className="inline-flex h-7 items-center rounded-md bg-brand px-2.5 text-[12px] font-semibold tracking-wide text-white">
-            New
+            FIXTH
           </span>
-          <span className="tracking-[-0.01em]">Every SIWES opening, in one place</span>
+          <span className="tracking-[-0.01em]">Specialised engineering talent infrastructure</span>
           <ArrowRight className="size-[15px] text-ink/40 transition group-hover:translate-x-0.5 group-hover:text-brand" />
         </SmartLink>
 
-        <h1 className="mt-8 font-display text-[42px] font-semibold leading-[1.02] tracking-[-0.04em] text-navy sm:text-[60px] lg:text-[80px]">
+        <h1 className="mt-8 font-display text-[40px] font-semibold leading-[1.02] tracking-[-0.04em] text-navy sm:text-[56px] lg:text-[72px]">
           <span className="-mx-[0.08em] -mb-[0.12em] block overflow-hidden px-[0.08em] pb-[0.12em]">
             <span className="home-intro-line block" style={delay(0.3)}>
-              Find your SIWES
+              Where Engineering Talent
             </span>
           </span>
           <span className="-mx-[0.08em] -mb-[0.12em] block overflow-hidden px-[0.08em] pb-[0.12em]">
             <span className="home-intro-line block" style={delay(0.42)}>
-              placement, <em className="whitespace-nowrap pr-1 font-semibold italic text-brand">stress-free.</em>
+              Meets <em className="whitespace-nowrap pr-1 font-semibold italic text-brand">Industry.</em>
             </span>
           </span>
         </h1>
 
         <p
-          className="home-intro mx-auto mt-7 max-w-[560px] text-[18px] leading-[1.5] text-ink/65 sm:text-[20px]"
+          className="home-intro mx-auto mt-7 max-w-[640px] text-[18px] leading-[1.5] text-ink/65 sm:text-[20px]"
           style={delay(0.75)}
         >
-          Verified openings. Apply with one profile. Track every step.
+          FIXTH connects engineering companies with emerging engineering talent, helping businesses build
+          stronger recruitment pipelines while empowering individuals to access meaningful industry opportunities.
+        </p>
+
+        <div className="home-intro mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row" style={delay(0.82)}>
+          <SmartLink
+            href={routes.companySignUp}
+            className="inline-flex h-12 w-full items-center justify-center gap-2 rounded-lg bg-brand px-6 text-[15px] font-semibold text-white transition-colors hover:bg-brand-strong sm:w-auto"
+          >
+            Find Engineering Talent <ArrowRight className="size-4" />
+          </SmartLink>
+          <SmartLink
+            href={routes.discover}
+            className="inline-flex h-12 w-full items-center justify-center gap-2 rounded-lg border border-brand-line bg-brand-soft px-6 text-[15px] font-semibold text-brand transition-colors hover:border-brand sm:w-auto"
+          >
+            Explore Opportunities
+          </SmartLink>
+        </div>
+        <p className="home-intro mx-auto mt-4 max-w-[620px] text-[14px] leading-[1.6] text-ink/60" style={delay(0.86)}>
+          An engineering employer?{' '}
+          <SmartLink href={routes.companySignUp} className="font-semibold text-brand transition hover:text-brand-strong">
+            Your Campus Recruitment Extension
+          </SmartLink>{' '}
+          — publish a role and review relevant applicants in one workspace.
         </p>
 
         <form
@@ -321,10 +344,7 @@ export default function HomeHero() {
         </div>
 
         <p className="home-intro mt-6 text-[14px] text-muted" style={delay(1.18)}>
-          Hiring students?{' '}
-          <SmartLink href={routes.companySignUp} className="font-medium text-brand transition hover:text-brand-strong">
-            Post a placement on Fixth →
-          </SmartLink>
+          Connecting talent, practical experience and industry demand.
         </p>
 
         <ul

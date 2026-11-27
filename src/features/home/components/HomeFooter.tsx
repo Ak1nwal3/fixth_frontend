@@ -36,10 +36,11 @@ export default function HomeFooter() {
           <div className="lg:col-span-7">
             <p className="text-[12px] font-semibold uppercase tracking-[0.18em] text-cyan/80">Stay in the loop</p>
             <h3 className="mt-4 max-w-[560px] font-display text-[30px] font-semibold leading-[1.05] tracking-[-0.025em] sm:text-[38px] lg:text-[44px]">
-              Fresh placements, <em className="italic text-cyan">every week.</em>
+              Fresh engineering opportunities, <em className="italic text-cyan">every week.</em>
             </h3>
             <p className="mt-3 max-w-[480px] text-[14.5px] text-white/60">
-              One short email with new openings from verified companies. No noise, no spam, unsubscribe in a click.
+              One short email with new opportunities from verified engineering employers. No noise, no spam,
+              unsubscribe in a click.
             </p>
           </div>
           <div className="lg:col-span-5">
@@ -51,7 +52,7 @@ export default function HomeFooter() {
                 id="home-nl"
                 type="email"
                 required
-                placeholder="you@school.edu.ng"
+                placeholder="you@example.com"
                 className="h-14 w-full rounded-full bg-white/[0.06] pl-5 pr-[146px] text-[14.5px] text-white outline-none ring-1 ring-white/15 transition placeholder:text-white/35 focus:ring-cyan/40"
               />
               <button className="absolute right-1.5 top-1.5 inline-flex h-11 items-center gap-2 rounded-full bg-white px-5 text-[14px] font-semibold text-navy transition hover:bg-cyan-soft">
@@ -68,7 +69,8 @@ export default function HomeFooter() {
           <div className="col-span-2 max-w-[320px]">
             <FixthWordmark className="h-8 w-auto text-cyan-soft" />
             <p className="mt-4 max-w-[280px] text-[13.5px] leading-[1.6] text-white/55">
-              The trusted way to find SIWES, IT and internship placements in Nigeria.
+              Specialised engineering talent infrastructure connecting engineering talent with industry opportunities
+              in Nigeria.
             </p>
           </div>
 

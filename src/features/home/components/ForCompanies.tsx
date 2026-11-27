@@ -24,18 +24,18 @@ export default function ForCompanies() {
 
       <div className="relative mx-auto max-w-[1240px] px-6 py-24 lg:px-10 lg:py-32">
         <div className="mx-auto max-w-[860px] text-center">
-          <p className="text-[13px] font-semibold uppercase tracking-[0.14em] text-brand">For companies</p>
+          <p className="text-[13px] font-semibold uppercase tracking-[0.14em] text-brand">For engineering employers · Your Campus Recruitment Extension</p>
           <h2 className="mt-4 font-display text-[36px] font-semibold leading-[1.04] tracking-[-0.03em] text-navy sm:text-[48px] lg:text-[60px]">
-            Meet your next engineers
-            <br className="hidden sm:block" /> <em className="italic text-brand">before they graduate.</em>
+            Build Your Future
+            <br className="hidden sm:block" /> <em className="italic text-brand">Engineering Workforce.</em>
           </h2>
           <p className="mx-auto mt-5 max-w-[560px] text-[17px] leading-[1.55] text-ink/60">
-            Post a SIWES or internship role and hear from engineering students who fit it — the right discipline, the
-            right level, close to your site.
+            FIXTH extends your recruitment reach, helping you discover emerging engineering talent, simplify
+            recruitment and build a sustainable pipeline of future engineering professionals.
           </p>
         </div>
 
-        <ol className="mt-14 grid gap-4 sm:gap-5 md:grid-cols-3 lg:mt-20">
+        <ol className="mt-14 grid gap-4 sm:gap-5 md:grid-cols-2 lg:mt-20 xl:grid-cols-4">
           {companySteps.map((step, i) => (
             <li key={step.title} className="rounded-2xl bg-white p-6 ring-1 ring-ink/[0.06] lg:p-7">
               <span className="inline-flex size-10 items-center justify-center rounded-xl bg-navy font-display text-[15px] font-semibold text-white">
@@ -57,14 +57,14 @@ export default function ForCompanies() {
                 <span className="inline-flex size-5 items-center justify-center rounded-full bg-cyan/20">
                   <Sparkles className="size-3 text-cyan" />
                 </span>
-                For companies
+                For engineering employers
               </div>
               <h3 className="mt-4 font-display text-[28px] font-semibold leading-[1.08] tracking-[-0.02em] sm:text-[34px] lg:text-[40px]">
-                Your next intern is
-                <br className="sm:hidden" /> <em className="italic text-cyan">already looking.</em>
+                Your Campus <em className="italic text-cyan">Recruitment Extension.</em>
               </h3>
               <p className="mt-3 max-w-[520px] text-[15px] text-white/70">
-                Post your first role in minutes and start hearing from engineering students this week.
+                Create your company profile, publish your first role, and start hearing from emerging engineering
+                talent.
               </p>
               <ul className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-[13px] text-white/70">
                 {companyPerks.map((perk) => (
@@ -81,7 +81,7 @@ export default function ForCompanies() {
                 href={routes.companySignUp}
                 className="group inline-flex h-12 items-center justify-center gap-2 rounded-xl bg-white px-6 text-[15px] font-semibold text-navy transition-colors hover:bg-cyan-soft"
               >
-                Post a placement
+                Find Engineering Talent
                 <ArrowRight className="size-4 transition group-hover:translate-x-0.5" />
               </SmartLink>
               <SmartLink
@@ -90,7 +90,6 @@ export default function ForCompanies() {
               >
                 Book a demo
               </SmartLink>
-              <p className="hidden text-right text-[11.5px] text-white/50 lg:block">No fees, no contracts.</p>
             </div>
           </div>
         </div>
